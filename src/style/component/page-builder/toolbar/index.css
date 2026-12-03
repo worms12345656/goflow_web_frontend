@@ -1,0 +1,114 @@
+/*css for all toolbar component*/
+
+.toolbar-space-controller .text-field-controller input {
+    text-align: center;
+    cursor: ew-resize;
+}
+
+.select-image-dialog .dialog-content .image-item-box,
+.select-image-dialog .dialog-content .giphy-item-box,
+.select-image-dialog .dialog-content .freepik-item-box,
+.select-image-dialog .dialog-content .storyset-item-box,
+.select-image-dialog .dialog-content .mega-item-box {
+    transition: all 0.35s;
+    height: 140px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: transparent  url('../../../../assets/images/transparent_background.png') repeat 50%;
+}
+
+.select-image-dialog .dialog-content .image-item-box:hover {
+    opacity: 0.5;
+    pointer: cursor;
+}
+
+.select-image-dialog .dialog-content .giphy-tab .search-input-container,
+.select-image-dialog .dialog-content .unsplash-tab .search-input-container,
+.select-image-dialog .dialog-content .freepik-tab .search-input-container,
+.select-image-dialog .dialog-content .storyset-tab .search-input-container,
+.select-image-dialog .dialog-content .mega-tab .search-input-container {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.select-image-dialog .dialog-content .giphy-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-image-dialog .dialog-content .unsplash-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-image-dialog .dialog-content .freepik-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-image-dialog .dialog-content .storyset-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-image-dialog .dialog-content .mega-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root{
+    height: 45px;
+}
+
+
+.select-image-dialog .image-card-container .image-more-actions {
+    display: none;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.select-image-dialog .image-card-container:hover .image-more-actions {
+    display: block;
+    opacity: 1;
+    cursor: pointer;
+}
+
+
+.select-image-dialog .more-action-popper div.MuiPaper-root.MuiPaper-elevation {
+    width: 150px !important;
+}
+
+
+.select-graphic-dialog .dialog-content .illustration-item-box,
+.select-graphic-dialog .dialog-content .icon-item-box,
+.select-graphic-dialog .dialog-content .storyset-item-box,
+.select-graphic-dialog .dialog-content .background-item-box,
+.select-graphic-dialog .dialog-content .shape-item-box {
+    transition: all 0.35s;
+    height: 140px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: transparent  url('../../../../assets/images/transparent_background.png') repeat 50%;
+}
+
+.select-graphic-dialog .dialog-content .graphic-item-box:hover {
+    opacity: 0.5;
+    pointer: cursor;
+}
+
+.select-graphic-dialog .dialog-content .illustration-tab .search-input-container,
+.select-graphic-dialog .dialog-content .storyset-tab .search-input-container,
+.select-graphic-dialog .dialog-content .shape-tab .search-input-container,
+.select-graphic-dialog .dialog-content .background-tab .search-input-container,
+.select-graphic-dialog .dialog-content .icon-tab .search-input-container {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.select-graphic-dialog .dialog-content .illustration-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-graphic-dialog .dialog-content .storyset-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-graphic-dialog .dialog-content .shape-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-graphic-dialog .dialog-content .background-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root,
+.select-graphic-dialog .dialog-content .icon-tab .search-input-container .MuiInputBase-root.MuiOutlinedInput-root{
+    height: 45px;
+}
+
+.setup-custom-questions-container .collapse-question {
+    margin-top: 0;
+}
+
+.setup-custom-questions-container .custom-question-action-container {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.setup-custom-questions-container .question-title-container:hover .custom-question-action-container {
+    display: block;
+    opacity: 1;
+}

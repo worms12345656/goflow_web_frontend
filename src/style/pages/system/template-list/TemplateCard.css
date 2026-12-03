@@ -1,0 +1,27 @@
+.template-container .template-main-card{
+    cursor: pointer;
+}
+
+.template-container .template-name:hover {
+    color: var(--primary) !important;
+}
+
+.template-container .template-main-card .MuiCardContent-root {
+    padding: 0px !important;
+}
+
+
+.template-container .template-more-actions {
+    display: none;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.template-container:hover .template-more-actions {
+    display: block;
+    opacity: 1;
+}
+
+.template-container .template-type svg {
+    color: #fdbb70;
+}

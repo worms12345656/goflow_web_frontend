@@ -1,0 +1,264 @@
+@font-face {
+    font-family: "Prata";
+    src: local("Prata"), url("./font/Prata/Prata-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Bodoni";
+    src: local("Bodoni"), url("./font/Bodoni/LibreBodoni-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Be Vietnam Pro";
+    src: local("Be Vietnam Pro"), url("./font/BeVietNam-Pro/BeVietnamPro-Black.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Beautique Display";
+    src: local("Beautique Display"), url("./font/Beautique-Display/BeautiqueDisplay-Black.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Breathing";
+    src: local("Breathing"), url("./font/Breathing/Breathing.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Philosopher";
+    src: local("Philosopher"), url("./font/Philosopher/Philosopher-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "DM Serif Display";
+    src: local("DM-Serif-Display"), url("./font/DM-Serif-Display/DMSerifDisplay-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "DFVN Menata";
+    src: local("DFVN Menata"), url("./font/DFVN-Menata/DFVN-Menata.otf") format("truetype");
+}
+
+
+@font-face {
+    font-family: "DejaVu Serif";
+    src: local("DejaVuSerif"), url("./font/DejaVuSerif/DejaVuSerif.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: local("Playfair-Display"), url("./font/Playfair-Display/PlayfairDisplay-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Rokkitt";
+    src: local("Rokkitt"), url("./font/Rokkitt/Rokkitt-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Parisienne";
+    src: local("Parisienne"), url("./font/Parisienne/Parisienne-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Mulish";
+    src: local("Mulish"), url("./font/Mulish/Mulish-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Francois one";
+    src: local("Francois-one"), url("./font/Francois-one/FrancoisOne-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Faustina";
+    src: local("Faustina"), url("./font/Faustina/Faustina-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Dancing script";
+    src: local("Dancing-script"), url("./font/Dancing-script/DancingScript-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Bungee outline";
+    src: local("Bungee-outline"), url("./font/Bungee-outline/BungeeOutline-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Bungee";
+    src: local("Bungee"), url("./font/Bungee/Bungee-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Angella White";
+    src: local("Angella-White"), url("./font/Angella-White/Angella-White.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Gistesy";
+    src: local("Gistesy"), url("./font/Gistesy/Gistesy.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Le Jour Script";
+    src: local("Le-Jour-Script"), url("./font/Le-Jour-Script/Le-Jour-Script.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Noto Serif Display";
+    src: local("Noto-Serif-Display"), url("./font/Noto-Serif-Display/NotoSerifDisplay.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: local("Poppins"), url("./font/Poppin/Poppins-Black.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "DM Sans";
+    src: local("DM-Sans"), url("./font/DM-San/DMSans.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Neue Einstellung";
+    src: local("Neue-einstellung"), url("./font/Neue-einstellung/NeueEinstellung.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Alata";
+    src: local("Alata"), url("./font/Alata/Alata.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Quicksand";
+    src: local("Quicksand"), url("./font/Quicksand/Quicksand.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Proxima Nova";
+    src: local("Proxima-Nova"), url("./font/Proxima-Nova/Proxima-Nova.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Cambria";
+    src: local("Cambria"), url("./font/Cambria/Cambria.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Comfortaa";
+    src: local("Comfortaa"), url("./font/Comfortaa/Comfortaa.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Cocomat Pro";
+    src: local("CocomatPro"), url("./font/CocomatPro/CocomatPro.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "TT Common Pro";
+    src: local("TT-Common-Pro"), url("./font/TT-Common-Pro/TT-Common-Pro.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Astra Studio";
+    src: local("Astra-Studio"), url("./font/Astra-Studio/Astra-Studio.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Jonathan Andrea";
+    src: local("Jonathan-andrea"), url("./font/Jonathan-andrea/jonathanandreasans-lgakd.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Avina Serif";
+    src: local("Avina-serif"), url("./font/Avina-serif/Aviano-Serif-Regular.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Futura";
+    src: local("Futura"), url("./font/Futura/futura-medium-bt.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Le Major";
+    src: local("Le-major"), url("./font/Le-major/TP\ Le\ Major.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Qalisha";
+    src: local("Qalisha"), url("./font/Qalisha/SVN-Qalisha\ Signature\ Serif.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Qalisha Signature Script";
+    src: local("Qalisha"), url("./font/Qualisha-Signature-Script/SVN-Qalisha\ Signature\ Script.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "Alegreya";
+    src: local("Alegreya"), url("./font/Alegreya/Alegreya-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Commorant";
+    src: local("Commorant"), url("./font/Cormorant/Cormorant-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Motherland Signature";
+    src: local("Motherland-Signature"), url("./font/MotherLand-Signature/Motherlandsignature-8MKa2.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Griffiths";
+    src: local("Griffiths"), url("./font/Griffiths/Griffiths.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "UTM Wedding K&T";
+    src: local("UTM-Wedding-K&T"), url("./font/UTM-Wedding-K&T/00188-UTM-Wedding-K&T.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "DFVN Elyaris";
+    src: local("DFVN Elyaris"), url("./font/DFVN-Elyaris/DFVN\ Elyaris.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "MTD Balerno";
+    src: local("MTD-Balerno"), url("./font/MTD-Balerno/MTD\ Balerno\ Regular.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "UTM Amherst";
+    src: local("UTM-Amherst"), url("./font/UTM-Amherst/UTM-Amherst.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "UTM Mabella";
+    src: local("UTM-Mabella"), url("./font/UTM-Mabella/00131-UTM-Mabella.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "UTM Americana";
+    src: local("UTM-Americana"), url("./font/UTM-Americana/UTM-Americana.ttf") format("truetype");
+}
+
+
+:root {
+    --primary: #1890ff;
+    --grey-color: #9E9E9E;
+    --grey-light-color: #f3f3f3;
+    --purple-bold-color: #5100a8;
+    --page-builder-control-box: #1890ff;
+    --page-builder-background-grey: #E0E0E0;
+    --page-builder-background-grey-bold: #9E9E9E;
+    --form-popup-title-color: #555555;
+    --form-popup-title-bg-color: #E0E0E0;
+    --form-popup-cancel-button-bg-color: #DDDDDD;
+    --form-popup-cancel-button-color: #666666;
+    --page-builder-movable-primary-color: #8b3dff99;
+    --page-builder-movable-primary-bold-color: #8b3dff;
+    --page-builder-movable-guildline-color: #b9129b;
+    --page-builder-add-row-background: #394c6026;
+    --grey-vendor-text: #717171;
+}

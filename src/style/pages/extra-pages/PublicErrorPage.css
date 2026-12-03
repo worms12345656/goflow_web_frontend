@@ -1,0 +1,7 @@
+.alert-title {
+    font-weight: 500;
+    color: red;
+    font-size: 20px;
+    position: relative;
+    bottom: 2px;
+}

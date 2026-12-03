@@ -1,0 +1,62 @@
+/*.template-public-box::-webkit-scrollbar {*/
+/*    width: 0;*/
+/*    background-color: transparent;*/
+/*}*/
+
+/*.template-public-box:hover {*/
+/*    transform: scale(1.1);*/
+/*    transition: all 0.35s;*/
+/*}*/
+
+.template-public-list .template-public-container:nth-child(-n+4) {
+    padding-top: 0px !important;
+}
+
+.template-public-container .template-simple-card{
+    cursor: pointer;
+}
+
+.template-public-container .template-name:hover {
+    color: var(--primary) !important;
+}
+
+.template-public-container .template-simple-card .MuiCardContent-root {
+    padding: 0px !important;
+}
+
+.template-public-container .template-type svg {
+    color: #fdbb70;
+}
+
+.template-public-container .template-simple-card .img-container {
+    overflow-x: hidden;
+    overflow-y: scroll;
+    object-fit: contain;
+    position: relative;
+    transition: transform 0.75s ease-out;
+    box-shadow: 0 0 6px 1px rgba(0,0,0,.1);
+    height: 130px;
+}
+
+.template-public-container .template-simple-card .img-container::-webkit-scrollbar {
+    display: none; /* Hide the vertical scrollbar on WebKit browsers */
+}
+
+.template-public-container .template-simple-card .img-container img {
+    transition: transform 0.75s ease-in-out;
+    max-width: 100%;
+    height: auto;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.template-public-container .template-simple-card:hover .img-container{
+    cursor: pointer;
+    transform: scale(1.075);
+}
+
+.template-public-container .template-simple-card:hover img {
+    transition: transform 0.75s ease-in-out;
+}

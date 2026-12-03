@@ -1,0 +1,98 @@
+.drag-drop-rotate-resize-container .moveable-control-box.unselected {
+    display: none !important;
+}
+
+.drag-drop-rotate-resize-container .moveable-direction {
+    border-color: red !important;
+}
+
+.drag-drop-rotate-resize-container .moveable-line.moveable-rotation-line {
+    display: none !important;
+}
+
+.drag-drop-rotate-resize-container .moveable-line.moveable-direction {
+    border: 1px solid var(--page-builder-movable-primary-color) !important;
+}
+
+.drag-drop-rotate-resize-container .moveable-control.moveable-rotation-control {
+    background-image: url('../../../../../assets/images/icons/rotate.svg') !important;
+    background-size: 70% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    border: 1px solid var(--grey-color) !important;
+    width: 16px !important;
+    height: 16px !important;
+
+}
+.drag-drop-rotate-resize-container .moveable-control.moveable-rotation-control:hover {
+    background-image: url('../../../../../assets/images/icons/rotate.white.svg') !important;
+    background-color: var(--page-builder-movable-primary-bold-color) !important;
+}
+
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-ne.moveable-resizable,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-sw.moveable-resizable,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-nw.moveable-resizable,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-se.moveable-resizable {
+    background-color: #fff !important;
+    border: 1px solid var(--grey-color) !important;
+    width: 10px !important;
+    height: 10px !important;
+    position: absolute !important;
+    left: 2px !important;
+    top: 2px !important;
+}
+
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-ne.moveable-resizable:hover,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-sw.moveable-resizable:hover,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-nw.moveable-resizable:hover,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-se.moveable-resizable:hover{
+    background-color: var(--page-builder-movable-primary-bold-color) !important;
+    border-color: var(--grey-color) !important;
+}
+
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-w.moveable-resizable,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-e.moveable-resizable {
+    width: 6px !important;
+    height: 12px !important;
+    background-color: white !important;
+    border: 1px solid var(--grey-color) !important;
+    border-radius: 4px !important;
+    position: absolute !important;
+    left: 4px !important;
+}
+
+
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-w.moveable-resizable:hover,
+.drag-drop-rotate-resize-container .moveable-control.moveable-direction.moveable-e.moveable-resizable:hover {
+    background-color: var(--page-builder-movable-primary-bold-color) !important;
+}
+
+/* pos guidelines */
+.drag-drop-rotate-resize-container .moveable-normal.movable-guideline-vertical,
+.drag-drop-rotate-resize-container .moveable-normal.movable-guideline-horizontal {
+    background: var(--page-builder-movable-guildline-color) !important;
+    border: none !important;
+}
+
+/* gap guidelines */
+/*.drag-drop-rotate-resize-container  .moveable-gap.movable-guideline-vertical {*/
+/*    background: #b30024 !important;*/
+/*    !*color: none !important;*!*/
+/*    border: none !important;*/
+/*}*/
+/*!* When snapped to an element in elementGuidelines *!*/
+/*.drag-drop-rotate-resize-container  .moveable-bold.movable-guideline-vertical {*/
+/*    background: #b30024 !important;*/
+/*    !*color: red !important;*!*/
+/*    border: none !important;*/
+/*}*/
+/*!* A dashed line between target and element *!*/
+/*.drag-drop-rotate-resize-container  .moveable-dashed.movable-guideline-vertical {*/
+/*    background: #b30024 !important;*/
+/*    color: red !important;*/
+/*    border: red !important;*/
+/*}*/
+
+
+
+

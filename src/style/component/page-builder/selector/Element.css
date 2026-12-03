@@ -1,0 +1,67 @@
+/*Css file for all selector of page builder*/
+/*.column-container {*/
+/*    border: 1px solid var(--page-builder-movable-primary-color);*/
+/*}*/
+
+/*.column-container.unselected {*/
+/*    border: none;*/
+/*}*/
+
+.invite-form-container .checkbox-container label span:first-child {
+    padding-left: 0;
+}
+
+.invite-form-container .best-wishes-container textarea{
+    height: 100px !important;
+    max-height: 100px !important;
+    resize: none;
+    padding: 8px;
+    border-radius: 4px;
+    transition: border-color 0.3s ease-in-out;
+}
+
+.invite-form-container .best-wishes-container textarea:focus-within {
+    border: 1px solid #f5222d;
+}
+
+.invite-form-container .best-wishes-container .best-wishes-textarea {
+    background-color: transparent;
+}
+
+.custom-form-container .checkbox-container label span:first-child {
+    padding-left: 0;
+}
+
+.custom-form-container .best-wishes-container textarea, .custom-form-container .text-area-question-container textarea{
+    height: 100px !important;
+    max-height: 100px !important;
+    resize: none;
+    padding: 8px;
+    border-radius: 4px;
+    transition: border-color 0.3s ease-in-out;
+}
+
+.custom-form-container .best-wishes-container textarea:focus-within, .custom-form-container .text-area-question-container  textarea:focus-within {
+    border: 1px solid #f5222d;
+}
+
+.custom-form-container .best-wishes-container .best-wishes-textarea,.custom-form-container .text-area-question-container .question-textarea  {
+    background-color: transparent;
+}
+
+.calendar-container table thead .MuiTableCell-root, .calendar-container table tbody .MuiTableCell-root{
+    padding: 0px !important;
+}
+
+.guest-list-response-container::-webkit-scrollbar {
+    display: none;
+}
+
+.guest-list-response-container {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.large-image-container .MuiDialog-container .MuiDialogContent-root{
+    padding: 10px !important;
+}

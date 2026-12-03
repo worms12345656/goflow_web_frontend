@@ -1,0 +1,26 @@
+.create-message-container .text-input fieldset {
+    /*border: none;*/
+    display: none;
+}
+
+.create-message-container .text-input textarea {
+    background-color: #f0f0f0;
+    height: 40px;
+    padding: 10px 10px 10px 15px;
+    border-radius: 18px;
+    position: relative;
+    bottom: 65%;
+}
+
+.create-message-container .text-input textarea:focus fieldset{
+    border: none !important;
+    outline: none !important;
+}
+
+.create-message-container .text-input fieldset:focus {
+    border: none !important;
+}
+
+.create-message-container .text-input .MuiOutlinedInput-root.Mui-focused {
+    box-shadow: none !important;
+}

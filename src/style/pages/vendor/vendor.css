@@ -1,0 +1,72 @@
+.vendor-list-cards .vendor-main-card div.MuiCardContent-root {
+    padding: 0;
+    min-height: 440px;
+}
+
+.recommend-vendor-list-cards .vendor-main-card div.MuiCardContent-root {
+    padding: 0;
+    min-height: 440px;
+}
+
+.vendor-list-cards .vendor-main-card .vendor-card-media::before {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0));
+}
+
+.vendor-filter-autocomplete-container div.MuiAutocomplete-root div.MuiFormControl-root div.MuiInputBase-root{
+    height: 100%;
+}
+
+
+/*.swiper-slide {*/
+/*    text-align: center;*/
+/*    font-size: 18px;*/
+/*    background: #fff;*/
+
+/*    !* Center slide text vertically *!*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*}*/
+.swiper-container .swiper-pagination {
+    display: none;
+}
+
+.swiper-container .swiper-button-prev, .swiper-container .swiper-button-next {
+    color: #000000 !important;
+}
+
+.swiper-container .swiper-button-prev::after,
+.swiper-container .swiper-button-next::after {
+    font-size: 24px;
+}
+
+.swiper-container .custom-swiper-button-next, .swiper-container .custom-swiper-button-prev {
+    width: 51px;
+    height: 51px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 0.987px solid #F1F1F1;
+    background: #fff;
+    box-shadow: 0 1.974px 11.249px #3f3f3f1a;
+    bottom: 60px;
+    z-index: 1000;
+    content: '';
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-container .custom-swiper-button-next {
+    position: relative;
+    left: 5px;
+}
+
+.swiper-container .custom-swiper-button-prev {
+    position: relative;
+    right: 0px;
+}
+
+.recommend-vendor-list-cards .see-more-maincard hr.MuiDivider-root {
+    display: none;
+}

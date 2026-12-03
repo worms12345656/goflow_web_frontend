@@ -1,0 +1,19 @@
+.task-list-container > :first-child {
+    margin-top: 35px !important;
+}
+
+
+.task-list-container .task-container .task-action-container {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.task-list-container .task-container:hover .task-action-container {
+    display: block;
+    opacity: 1;
+}
+
+.task-filter-container .MuiCardContent-root{
+    width: 100%;
+}

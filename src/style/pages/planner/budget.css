@@ -1,0 +1,23 @@
+.budget-list-container .budget-container .budget-action-container {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.budget-list-container .budget-container:hover .budget-action-container {
+    display: block;
+    opacity: 1;
+}
+
+#budget-category-sum-chart .apexcharts-canvas .apexcharts-legend, #recommend-sum-chart .apexcharts-canvas .apexcharts-legend {
+    top: 5% !important;
+    overflow-y: scroll;
+    font-size: 14px !important;
+    width: 40% !important;
+    height: 90% !important;
+}
+
+#budget-category-sum-chart .apexcharts-canvas .apexcharts-legend .apexcharts-legend-series,
+#recommend-sum-chart .apexcharts-canvas .apexcharts-legend .apexcharts-legend-series{
+    margin-bottom: 5px !important;
+}
